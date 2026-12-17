@@ -1,0 +1,133 @@
+{
+  "formatVersion": 1,
+  "game": "minecraft",
+  "versionId": "1.0.0",
+  "name": "Тихая застава",
+  "summary": "Лёгкий vanilla+ Fabric 1.16.5 для случайного мира: костёр, инструменты и полезный инвентарь.",
+  "files": [
+    {
+      "path": "mods/ferritecore-2.1.1-fabric.jar",
+      "hashes": {
+        "sha1": "d099bf16b03666705173120d933facd0c0f33e44",
+        "sha512": "77881a04bc28fc409da30dd469fb59d2aae56baad667fe7a811d9b14ce0c255f6a1e5d67d26fb9c0527ba0e28522f073f12a0102f4ea9490bf80492311046422"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/3UkWIj4a/ferritecore-2.1.1-fabric.jar"
+      ],
+      "fileSize": 109960
+    },
+    {
+      "path": "mods/lithium-fabric-mc1.16.5-0.6.6.jar",
+      "hashes": {
+        "sha1": "ff9416b228333b481cdc98ec50c5f9944225d16b",
+        "sha512": "bb2dd085a6c5fcf86ba9a63d680fb5144a5788efe9c00a9417d978722dbb84163e47bb545c310869647924dad89bcfe2bbe04cd64476b304eada914083e5c094"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/mc1.16.5-0.6.6/lithium-fabric-mc1.16.5-0.6.6.jar"
+      ],
+      "fileSize": 349400
+    },
+    {
+      "path": "mods/campfirespawnandtweaks-fabric_1.16.5-2.1.jar",
+      "hashes": {
+        "sha1": "0565dedb612a9b2892efa5226b2a510a956476b1",
+        "sha512": "0f6e7a6f12f452a51fa33a82394cc23fe6e0a7bfd4b9604a59d49a4196bf78e956caa9a1484fd6bb1dd4b4e84489a88e6cfa18412b1c45f11afc00106fcbb0e7"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/wcTF0Tg1/versions/p0mL3FSW/campfirespawnandtweaks-fabric_1.16.5-2.1.jar"
+      ],
+      "fileSize": 30251
+    },
+    {
+      "path": "mods/betterthanmending-1.3.0.jar",
+      "hashes": {
+        "sha512": "d821e1a0c991edd2e5c96553b51ade1a10ee95eebe923d5d7f45afc03f95ee3b9599762dd4d5b2273ca31ec6ded9e421858f2b08590f913f93e73734f6576428",
+        "sha1": "4e1b2c8baad90324d7b45eaa4c39f8249c3d0a64"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Lvv4SHrK/versions/1.3.0/betterthanmending-1.3.0.jar"
+      ],
+      "fileSize": 4152
+    },
+    {
+      "path": "mods/appleskin-fabric-mc1.16.5-2.5.1.jar",
+      "hashes": {
+        "sha512": "34c5d98545f37462dc4cac0482683c477bc55d15cdb9bd26a7bf407114613ea5a51628d41b57067cd5056cbbf1a6d114c44015bc46a110384403033a5452d960",
+        "sha1": "5723e5df8c443e54aaccfbc2443343fece2cd31a"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/8N1HVFeQ/appleskin-fabric-mc1.16.5-2.5.1.jar"
+      ],
+      "fileSize": 928888
+    },
+    {
+      "path": "mods/MouseTweaks-fabric-mc1.16.5-2.22.jar",
+      "hashes": {
+        "sha1": "f4a0e774686cbc821712a7bb66bcdbcc1d07fe95",
+        "sha512": "7bc58c3f1d6feea169faf490627b88377a431743924c268c071bf5ee5302b50bea29e88505bf53007e743f3dde3e252baba157109aeb0eefbdfa0073c16dcd2c"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/aC3cM3Vq/versions/1.16.5-2.22-fabric/MouseTweaks-fabric-mc1.16.5-2.22.jar"
+      ],
+      "fileSize": 71630
+    },
+    {
+      "path": "mods/fabric-api-0.42.0+1.16.jar",
+      "hashes": {
+        "sha1": "54970c87bc1cf0bb93df57ec3a0b3bbb67c7ab0c",
+        "sha512": "20defa796ea605fbad3285a7216c3bf8ac88bffbd0eee997c77e49dd6fbcf86631ef4ab75ab571d3d402181d1aa5c2bd945985a5119b411ef014b31c4ee1a5fb"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/0.42.0%2B1.16/fabric-api-0.42.0%2B1.16.jar"
+      ],
+      "fileSize": 1090414
+    },
+    {
+      "path": "mods/collective-fabric-1.16.5-5.50.jar",
+      "hashes": {
+        "sha1": "d4f1f933e67752f8562095b8d5411f9d744499d2",
+        "sha512": "b3205756ed799ca099e844153081a2189f5519e6be36ddcfe4acdc42332f26a81b3167365266080de8b0e00db35abf870641e395cba2ae7822f452802d0978e1"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/e0M1UDsY/versions/diqQmTlH/collective-fabric-1.16.5-5.50.jar"
+      ],
+      "fileSize": 555560
+    }
+  ],
+  "dependencies": {
+    "minecraft": "1.16.5",
+    "fabric-loader": "0.16.14"
+  }
+}

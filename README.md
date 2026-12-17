@@ -14,3 +14,12 @@
 
 Собственные сценарии установки и упаковки: GPL-3.0-only, см. LICENSE. Minecraft,
 лаунчер и моды не входят в архив и распространяются отдельно по правилам их авторов.
+
+### Один EXE для Windows x64
+
+В [выпуске 1.0.1](https://github.com/deathcorporated/tikhaya-zastava/releases/tag/v1.0.1)
+есть отдельный установщик для Windows 10/11 x64 без PowerShell и .NET.
+Создай отдельный профиль 1.16.5 с Fabric 0.16.14, открой его папку через
+`Open Folder`, вставь этот путь в окно Setup и подтверди `INSTALL`.
+Подписи Authenticode нет. Если Windows предупредит, можно воспользоваться
+BAT или ручной установкой. Оригинальный исходник EXE: [windows-setup](windows-setup).
